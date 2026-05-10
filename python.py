@@ -210,7 +210,7 @@ async def stop_polls(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 def main():
     # এখানে আপনার বটের টোকেন দিন
-    TOKEN = "YOUR_BOT_TOKEN_HERE"
+    TOKEN = "8510390237:AAEf9zpzBG02rEUPiyUemqg04zqPSLBEteY"
     
     app = Application.builder().token(TOKEN).build()
 
